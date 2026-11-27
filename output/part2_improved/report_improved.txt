@@ -1,0 +1,20 @@
+Lab 3 - Problema 2 IMBUNATATIT | max_dim=500 topm=20 ratio=0.75
+Train=400 Test=83 Clase=['BCU', 'BVD_COPOU', 'UAIC']
+Metode (ensemble): ['SIFT', 'ORB', 'BRISK', 'AKAZE']
+Scor = nr. potriviri bune (kNN+ratio); normalizare pe rand; votare 'media top-M pe clasa'.
+
+--- SIFT (individual) --- acc = 0.5783 | imagini test fara keypoints: 0
+--- ORB (individual) --- acc = 0.6386 | imagini test fara keypoints: 0
+--- BRISK (individual) --- acc = 0.6386 | imagini test fara keypoints: 0
+--- AKAZE (individual) --- acc = 0.6265 | imagini test fara keypoints: 0
+
+=== ENSEMBLE (SIFT+ORB+BRISK+AKAZE) ===
+ACURATETE = 0.7470
+Matrice de confuzie (rand=real, col=prezis), clase ['BCU', 'BVD_COPOU', 'UAIC']:
+    13    0    2
+     2    9   16
+     0    1   40
+  BCU        precision=0.867 recall=0.867 f1=0.867
+  BVD_COPOU  precision=0.900 recall=0.333 f1=0.486
+  UAIC       precision=0.690 recall=0.976 f1=0.808
+Fara situatii de paritate.

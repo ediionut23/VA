@@ -1,0 +1,120 @@
+Lab 3 - Problema 1 | imagine: sample.jpg | dimensiune: (442, 640)
+Metode disponibile: SIFT, ORB, KAZE, BRISK, AKAZE, Harris
+
+=== a) Numar keypoints / metoda ===
+  SIFT    : 2905
+  ORB     : 2000
+  KAZE    : 2223
+  BRISK   : 2823
+  AKAZE   : 1563
+  Harris  : 19142
+
+=== b) Comparatie metode: numar keypoints + distributie 8x8 ===
+
+[SIFT] total keypoints = 2905
+Distributie pe grila 8x8 (nr. keypoints / regiune):
+   140  104   82   36   29   31   21   34
+    59   49   40   38   31   47   33   10
+    35   27   35   23   33   27   27   28
+    62   29   22   30   27   39   12   24
+    79   59   29   27   25   37   30   14
+    99  109   65   33   40   31   38   23
+   142  102  102   64   79   80   64   25
+    19   26   39   44   30   22   25   40
+Regiuni acoperite: 64/64 | max/regiune=142 | medie=45.4
+
+[ORB] total keypoints = 2000
+Distributie pe grila 8x8 (nr. keypoints / regiune):
+    63   65   63    5    1    7    4    8
+    16   73   83   50   25   30   22    5
+    10   56   99   61   43   43   55   13
+     2   61   92   53   38   31   15   14
+     3   63   77   49    9   47   19    6
+     0   45   50   27   48   24    5    0
+     0   24   30   73   87   33   16    0
+     0    0    1   11   14    5   15   13
+Regiuni acoperite: 58/64 | max/regiune=99 | medie=31.2
+
+[KAZE] total keypoints = 2223
+Distributie pe grila 8x8 (nr. keypoints / regiune):
+    90   99   67   42   26   34   12   28
+    51   45   58   51   40   48   35    7
+     9   39   55   41   44   25   39   29
+    21   42   53   37   40   37   11   19
+    31   54   45   42   28   34   23   23
+    12   24   67   66   59   32   19   11
+    15   27   37   49   58   45   30   37
+     0    0    9   18   12   10   18   14
+Regiuni acoperite: 62/64 | max/regiune=99 | medie=34.7
+
+[BRISK] total keypoints = 2823
+Distributie pe grila 8x8 (nr. keypoints / regiune):
+    75   92   93   18   11   15    6   14
+    21   74   59   52   28   39   25    8
+    13   56   51   53   38   41   37   33
+    12   68   53   58   50   43   13   24
+    50  106   54   54   37   54   29   17
+    47  102  101   43   61   47   30   24
+    48   93   94   80   76   88   52   19
+     1    9   26   34   19   13   21   21
+Regiuni acoperite: 64/64 | max/regiune=106 | medie=44.1
+
+[AKAZE] total keypoints = 1563
+Distributie pe grila 8x8 (nr. keypoints / regiune):
+    26   37   23    9    7    7    2    9
+     9   35   47   35   24   37   20    6
+     3   41   51   43   41   26   34   14
+     1   41   41   34   41   39   13   10
+     8   53   38   42   28   31   27    7
+     7   24   58   55   62   32   17    5
+     8   32   33   37   47   37   21    9
+     0    0    5   12    5    4    8    5
+Regiuni acoperite: 62/64 | max/regiune=62 | medie=24.4
+
+[Harris] total keypoints = 19142
+Distributie pe grila 8x8 (nr. keypoints / regiune):
+  1941 1350 1217  199  145  196  113  122
+   698  638  300  133   92  111  114   23
+   450  177  212  144  130  115  141   72
+  1153  217  247  157  140  168   60   92
+   788  472  209  157   97  146   47   90
+   329  807  518  111  281  143  107   67
+   207  537  392  554  483  310  191  143
+     3   30   85  175  131   80  121  264
+Regiuni acoperite: 64/64 | max/regiune=1941 | medie=299.1
+
+=== c1) MATCHING original vs. MEAN BLUR ===
+metoda   |               mean 3x3 |               mean 7x7 |             mean 15x15
+-----------------------------------------------------------------------------------
+SIFT     |       BF=1232 kNN=1123 |       BF= 409 kNN= 304 |       BF= 171 kNN= 124
+ORB      |       BF=1559 kNN=1533 |       BF= 856 kNN= 619 |       BF= 329 kNN= 141
+KAZE     |       BF=1925 kNN=1955 |       BF=1078 kNN=1029 |       BF= 316 kNN= 215
+BRISK    |       BF=1326 kNN=1414 |       BF= 404 kNN= 407 |       BF= 120 kNN= 123
+AKAZE    |       BF=1339 kNN=1349 |       BF= 902 kNN= 889 |       BF= 311 kNN= 216
+
+=== c2) MATCHING original vs. GAUSSIAN BLUR ===
+metoda   |              gauss 3x3 |              gauss 7x7 |            gauss 15x15
+-----------------------------------------------------------------------------------
+SIFT     |       BF=1459 kNN=1361 |       BF= 660 kNN= 587 |       BF= 336 kNN= 214
+ORB      |       BF=1647 kNN=1636 |       BF=1255 kNN=1133 |       BF= 789 kNN= 590
+KAZE     |       BF=1989 kNN=2023 |       BF=1552 kNN=1584 |       BF= 858 kNN= 804
+BRISK    |       BF=1570 kNN=1626 |       BF= 745 kNN= 753 |       BF= 327 kNN= 341
+AKAZE    |       BF=1384 kNN=1394 |       BF=1151 kNN=1162 |       BF= 743 kNN= 715
+
+=== d) MATCHING original vs. ROTATED ===
+metoda   |             rot 15 deg |             rot 45 deg |             rot 90 deg
+-----------------------------------------------------------------------------------
+SIFT     |       BF=1791 kNN=1697 |       BF=1478 kNN=1372 |       BF=1720 kNN=1736
+ORB      |       BF=1215 kNN=1012 |       BF=1090 kNN= 896 |       BF=1070 kNN= 931
+KAZE     |       BF=1587 kNN=1550 |       BF=1423 kNN=1394 |       BF=1394 kNN=1373
+BRISK    |       BF=1535 kNN=1420 |       BF=1292 kNN=1176 |       BF=1419 kNN=1288
+AKAZE    |       BF=1174 kNN=1140 |       BF=1050 kNN=1037 |       BF=1041 kNN=1019
+
+=== e) MATCHING original vs. GAUSSIAN NOISE ===
+metoda   |               sigma 10 |               sigma 25 |               sigma 50
+-----------------------------------------------------------------------------------
+SIFT     |       BF=1727 kNN=1447 |       BF=1239 kNN= 727 |       BF= 979 kNN= 390
+ORB      |       BF=1615 kNN=1563 |       BF=1259 kNN=1064 |       BF= 937 kNN= 656
+KAZE     |       BF=1997 kNN=1993 |       BF=1814 kNN=1769 |       BF=1572 kNN=1403
+BRISK    |       BF=2083 kNN=1915 |       BF=1795 kNN=1074 |       BF=1597 kNN= 591
+AKAZE    |       BF=1393 kNN=1375 |       BF=1231 kNN=1176 |       BF=1063 kNN= 892

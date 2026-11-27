@@ -1,0 +1,11 @@
+# arhiva dataset (redundanta - imaginile sunt deja dezarhivate)
+dataset/*.ZIP
+dataset/*.zip
+
+# cache de scoruri (regenerabil automat de scripturi)
+output/cache_*.npz
+
+# python
+__pycache__/
+*.pyc
+.DS_Store

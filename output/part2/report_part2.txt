@@ -1,0 +1,177 @@
+Lab 3 - Problema 2 | dataset=dataset | max_dim=400
+Train=400 Test=83 Clase=['BCU', 'BVD_COPOU', 'UAIC']
+Metode testate: ['SIFT', 'ORB', 'BRISK', 'AKAZE']
+
+########## METODA SIFT ##########
+Imagini train fara keypoints: 0 | test fara keypoints: 0
+
+--- SIFT / matching=bf ---
+Acuratete = 0.5301
+Matrice de confuzie (rand=real, col=prezis), ordine clase ['BCU', 'BVD_COPOU', 'UAIC']:
+     2    6    7
+     0   19    8
+     0   18   23
+Situatii de paritate (eticheta aleatoare) la 3 imagini: ['BC_00149.JPG', 'UAIC_00217.JPG', 'UAIC_00235.JPG']
+Matrice confuzie salvata: output/part2/confusion_SIFT_bf.png
+              precision    recall  f1-score   support
+
+         BCU       1.00      0.13      0.24        15
+   BVD_COPOU       0.44      0.70      0.54        27
+        UAIC       0.61      0.56      0.58        41
+
+    accuracy                           0.53        83
+   macro avg       0.68      0.47      0.45        83
+weighted avg       0.62      0.53      0.51        83
+
+
+--- SIFT / matching=knn ---
+Acuratete = 0.5783
+Matrice de confuzie (rand=real, col=prezis), ordine clase ['BCU', 'BVD_COPOU', 'UAIC']:
+     7    2    6
+     1   12   14
+     4    8   29
+Situatii de paritate (eticheta aleatoare) la 6 imagini: ['UAIC_00220.JPG', 'UAIC_00223.JPG', 'UAIC_00224.JPG', 'UAIC_00226.JPG', 'UAIC_00229.JPG', 'UAIC_00241.JPG']
+Matrice confuzie salvata: output/part2/confusion_SIFT_knn.png
+              precision    recall  f1-score   support
+
+         BCU       0.58      0.47      0.52        15
+   BVD_COPOU       0.55      0.44      0.49        27
+        UAIC       0.59      0.71      0.64        41
+
+    accuracy                           0.58        83
+   macro avg       0.57      0.54      0.55        83
+weighted avg       0.58      0.58      0.57        83
+
+
+########## METODA ORB ##########
+Imagini train fara keypoints: 0 | test fara keypoints: 0
+
+--- ORB / matching=bf ---
+Acuratete = 0.4699
+Matrice de confuzie (rand=real, col=prezis), ordine clase ['BCU', 'BVD_COPOU', 'UAIC']:
+     4    5    6
+     1   16   10
+     1   21   19
+Fara situatii de paritate.
+Matrice confuzie salvata: output/part2/confusion_ORB_bf.png
+              precision    recall  f1-score   support
+
+         BCU       0.67      0.27      0.38        15
+   BVD_COPOU       0.38      0.59      0.46        27
+        UAIC       0.54      0.46      0.50        41
+
+    accuracy                           0.47        83
+   macro avg       0.53      0.44      0.45        83
+weighted avg       0.51      0.47      0.47        83
+
+
+--- ORB / matching=knn ---
+Acuratete = 0.5301
+Matrice de confuzie (rand=real, col=prezis), ordine clase ['BCU', 'BVD_COPOU', 'UAIC']:
+    11    2    2
+     6   10   11
+     9    9   23
+Situatii de paritate (eticheta aleatoare) la 10 imagini: ['BCU_00082.JPG', 'BC_00153.JPG', 'BC_00156.JPG', 'UAIC_00215.JPG', 'UAIC_00218.JPG', 'UAIC_00220.JPG', 'UAIC_00224.JPG', 'UAIC_00226.JPG', 'UAIC_00231.JPG', 'UAIC_00236.JPG']
+Matrice confuzie salvata: output/part2/confusion_ORB_knn.png
+              precision    recall  f1-score   support
+
+         BCU       0.42      0.73      0.54        15
+   BVD_COPOU       0.48      0.37      0.42        27
+        UAIC       0.64      0.56      0.60        41
+
+    accuracy                           0.53        83
+   macro avg       0.51      0.55      0.52        83
+weighted avg       0.55      0.53      0.53        83
+
+
+########## METODA BRISK ##########
+Imagini train fara keypoints: 0 | test fara keypoints: 0
+
+--- BRISK / matching=bf ---
+Acuratete = 0.5422
+Matrice de confuzie (rand=real, col=prezis), ordine clase ['BCU', 'BVD_COPOU', 'UAIC']:
+     0    3   12
+     0    6   21
+     0    2   39
+Fara situatii de paritate.
+Matrice confuzie salvata: output/part2/confusion_BRISK_bf.png
+              precision    recall  f1-score   support
+
+         BCU       0.00      0.00      0.00        15
+   BVD_COPOU       0.55      0.22      0.32        27
+        UAIC       0.54      0.95      0.69        41
+
+    accuracy                           0.54        83
+   macro avg       0.36      0.39      0.34        83
+weighted avg       0.45      0.54      0.44        83
+
+
+--- BRISK / matching=knn ---
+Acuratete = 0.4699
+Matrice de confuzie (rand=real, col=prezis), ordine clase ['BCU', 'BVD_COPOU', 'UAIC']:
+    10    0    5
+     5    4   18
+    16    0   25
+Situatii de paritate (eticheta aleatoare) la 4 imagini: ['BC_00151.JPG', 'UAIC_00227.JPG', 'UAIC_00232.JPG', 'UAIC_00241.JPG']
+Matrice confuzie salvata: output/part2/confusion_BRISK_knn.png
+              precision    recall  f1-score   support
+
+         BCU       0.32      0.67      0.43        15
+   BVD_COPOU       1.00      0.15      0.26        27
+        UAIC       0.52      0.61      0.56        41
+
+    accuracy                           0.47        83
+   macro avg       0.61      0.47      0.42        83
+weighted avg       0.64      0.47      0.44        83
+
+
+########## METODA AKAZE ##########
+Imagini train fara keypoints: 0 | test fara keypoints: 0
+
+--- AKAZE / matching=bf ---
+Acuratete = 0.4699
+Matrice de confuzie (rand=real, col=prezis), ordine clase ['BCU', 'BVD_COPOU', 'UAIC']:
+     1    5    9
+     0    9   18
+     0   12   29
+Fara situatii de paritate.
+Matrice confuzie salvata: output/part2/confusion_AKAZE_bf.png
+              precision    recall  f1-score   support
+
+         BCU       1.00      0.07      0.12        15
+   BVD_COPOU       0.35      0.33      0.34        27
+        UAIC       0.52      0.71      0.60        41
+
+    accuracy                           0.47        83
+   macro avg       0.62      0.37      0.35        83
+weighted avg       0.55      0.47      0.43        83
+
+
+--- AKAZE / matching=knn ---
+Acuratete = 0.5542
+Matrice de confuzie (rand=real, col=prezis), ordine clase ['BCU', 'BVD_COPOU', 'UAIC']:
+     9    0    6
+     4    5   18
+     7    2   32
+Situatii de paritate (eticheta aleatoare) la 3 imagini: ['BCU_00084.JPG', 'BC_00146.JPG', 'UAIC_00230.JPG']
+Matrice confuzie salvata: output/part2/confusion_AKAZE_knn.png
+              precision    recall  f1-score   support
+
+         BCU       0.45      0.60      0.51        15
+   BVD_COPOU       0.71      0.19      0.29        27
+        UAIC       0.57      0.78      0.66        41
+
+    accuracy                           0.55        83
+   macro avg       0.58      0.52      0.49        83
+weighted avg       0.60      0.55      0.51        83
+
+
+================ SUMAR ACURATETE ================
+  SIFT   / bf  : 0.5301
+  SIFT   / knn : 0.5783
+  ORB    / bf  : 0.4699
+  ORB    / knn : 0.5301
+  BRISK  / bf  : 0.5422
+  BRISK  / knn : 0.4699
+  AKAZE  / bf  : 0.4699
+  AKAZE  / knn : 0.5542
